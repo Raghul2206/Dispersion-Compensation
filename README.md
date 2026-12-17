@@ -32,6 +32,8 @@ Therefore, given target values for chromatic dispersion and attenuation loss plu
 1. Determine the maximum allowable fiber loss  
 2. Determine the maximum allowable chromatic dispersion  
 3. Based on the results of (1) and (2), determine the lengths of the transmission fiber and the DCF  
+<img width="578" height="1040" alt="WhatsApp Image 2026-12-10 at 9 32 07 AM" src="https://github.com/user-attachments/assets/83fb5f70-412a-46a2-b1df-a9922921dd46" />
+<img width="1040" height="532" alt="WhatsApp Image 2026-12-10 at 9 32 16 AM" src="https://github.com/user-attachments/assets/927f61ab-9ee0-4dc1-866a-0bd6ffd5fb75" />
 
 ---
 
